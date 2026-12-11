@@ -49,4 +49,4 @@ ___
 [Santulator Download]:https://santulator.github.io/download/
 
 [OpenJFX]:https://openjfx.io/
-[Adoptium](https://adoptium.net)
+[Adoptium]:https://adoptium.net
