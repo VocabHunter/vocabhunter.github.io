@@ -14,7 +14,7 @@ I've just published my article [Using the Java Packager with JDK 11] on Medium. 
 
 # Update: _jpackage_ is now Production-Ready
 
-As of JDK 16, _jpackage_ is now production-ready.  I've written an updated article, [Installable Java Apps with jpackage] and I would recommend that now, rather than the orginal article.
+As of JDK 16, _jpackage_ is now production-ready.  I've written an updated article, [Installable Java Apps with jpackage] and I would recommend that now, rather than the original article.
 
 [![Installable Java Apps with jpackage](/assets/jpackage-installable-java-apps.png){: .center-image }][Installable Java Apps with jpackage]
 

@@ -18,7 +18,7 @@ VocabHunter v1.0.20 is now available.  Get your copy from the [download](/downlo
 
 * Your saved VocabHunter session files can be used as filters and you can now clearly see the words that will be included in the filter:
 
-![VocabHunter Sesson Filter](/assets/VocabHunter-v1.0.20-Session-Filter.png){: .center-image }
+![VocabHunter Session Filter](/assets/VocabHunter-v1.0.20-Session-Filter.png){: .center-image }
 
 * If you're studying a foreign language and keep track of word lists either in text documents or in spreadsheets, you can use these files as filters:
 

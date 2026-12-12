@@ -92,9 +92,9 @@ public void initMocks() {
 
 The updated version of [`TextGridManagerTest`](https://github.com/VocabHunter/VocabHunter/blob/a9c396e5796da72a6aeb2ce691bf034e4f8e06a2/core/src/test/java/io/github/vocabhunter/analysis/grid/TextGridManagerTest.java#L42-L45) shows an example of the change in context.
 
-# Code Coverage with Jacoco
+# Code Coverage with JaCoCo
 
-You can find the latest test coverage information for VocabHunter [online in Codecov][Codecov].  This is automatically updated for each push of the project to GitHub as part of the Continuous Integration process.  The coverage information itself is generated using [Jacoco].  Prior to the change to JUnit 5, the Jacoco plugin was configured as follows in [build.gradle](https://github.com/VocabHunter/VocabHunter/blob/1.0.21/build.gradle#L81-L90):
+You can find the latest test coverage information for VocabHunter [online in Codecov][Codecov].  This is automatically updated for each push of the project to GitHub as part of the Continuous Integration process.  The coverage information itself is generated using [JaCoCo].  Prior to the change to JUnit 5, the JaCoCo plugin was configured as follows in [build.gradle](https://github.com/VocabHunter/VocabHunter/blob/1.0.21/build.gradle#L81-L90):
 
 ```groovy
 subprojects {
@@ -113,7 +113,7 @@ subprojects {
 }
 ```
 
-After the move to JUnit 5, I needed to update the build script [build.gradle](https://github.com/VocabHunter/VocabHunter/blob/a9c396e5796da72a6aeb2ce691bf034e4f8e06a2/build.gradle#L87-L105) to get Jacoco working again:
+After the move to JUnit 5, I needed to update the build script [build.gradle](https://github.com/VocabHunter/VocabHunter/blob/a9c396e5796da72a6aeb2ce691bf034e4f8e06a2/build.gradle#L87-L105) to get JaCoCo working again:
 
 ```groovy
 subprojects {
@@ -280,7 +280,7 @@ ___
 [BaeldungJUnit5]:http://www.baeldung.com/junit-5
 
 [Mockito]:http://mockito.org/
-[Jacoco]:http://www.eclemma.org/jacoco/
+[JaCoCo]:http://www.eclemma.org/jacoco/
 [PMD]:https://pmd.github.io/
 [LibreOffice]:https://www.libreoffice.org/
 

@@ -44,7 +44,7 @@ To package up the software we need the right tools for the job. Here is a list o
 * [AdoptOpenJDK] provide pre-built JDK 16 binaries. These are a great choice for an Open Source project.
 * Key to this is the [_jpackage_] tool itself. This is now included as a part of the JDK.
 * [_jlink_] is used by _jpackage_ to reduce the included parts of the JDK to just those modules that we actually need. Again, this doesn't need to be downloaded and installed separately as it comes with the JDK.
-* You will need the [WIX Toolset] on Windows for building installable bundles.
+* You will need the [WiX Toolset] on Windows for building installable bundles.
 * On Ubuntu Linux, you need _FakeRoot_ and _BinUtils_ that are easily installed using _apt_.
 * It is convenient to include the creation of the installable bundle as part of the standard build process for the software. VocabHunter is built using [Gradle], so I have placed the packaging under the control of the Gradle build. Since VocabHunter uses the Gradle Wrapper, you don't need to download and install Gradle separately.
 * VocabHunter has a [JavaFX] user interface, so we need the JavaFX module files. The Gradle build for the project downloads these from Maven Central.
@@ -203,7 +203,7 @@ ___
 
 [_jpackage_]:https://docs.oracle.com/en/java/javase/16/jpackage/
 [_jlink_]:https://docs.oracle.com/en/java/javase/16/docs/specs/man/jlink.html
-[WIX Toolset]:https://wixtoolset.org/
+[WiX Toolset]:https://wixtoolset.org/
 [JavaFX]:https://openjfx.io/
 [Gradle]:https://gradle.org/
 [AdoptOpenJDK]:https://adoptopenjdk.net/

@@ -123,7 +123,7 @@ Once you have been working with VocabHunter for a while you will build up a coll
 
 This will bring up a file dialogue so that you can choose the VocabHunter session file to use as a filter.  Once you have selected a file, you will see a new dialogue with the words in that file:
 
-![VocabHunter Sesson Filter](/assets/VocabHunter-Session-Filter.png){: .center-image }
+![VocabHunter Session Filter](/assets/VocabHunter-Session-Filter.png){: .center-image }
 
 Here you can select whether you would like to exclude just the words that you previously marked as known or if you would also like to exclude the words you marked as unknown.  Having made your selection you should press "Add Filter" to include the session file in your filters.
 

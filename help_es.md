@@ -132,7 +132,7 @@ Cuando lleves un tiempo trabajando con VocabHunter habrás creado una colección
 
 Aparecerá un cuadro de diálogo donde podrás elegir la sesión de VocabHunter a usar como filtro. Una vez hayas seleccionado el fichero, verás el siguiente cuadro de diálogo que incluye las palabras que hay en ese fichero:
 
-![VocabHunter Sesson Filter](/assets/VocabHunter-Session-Filter.png){: .center-image }
+![VocabHunter Session Filter](/assets/VocabHunter-Session-Filter.png){: .center-image }
 
 Aquí podrás seleccionar si quieres excluir sólo las palabras que previamente marcaste como conocidas o si también quieres excluir las palabras que marcaste como desconocidas, puesto que ya las has estudiado y ahora ya las conoces. Una vez hayas seleccionado tu criterio, puedes clickar en "Añadir Filtros" para incluir los mismos en tu sesión.
 

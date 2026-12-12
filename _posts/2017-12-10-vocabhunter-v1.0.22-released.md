@@ -20,7 +20,7 @@ The main changes in this release are:
 ![VocabHunter Add Note to Word](/assets/VocabHunter-v1.0.22-Add-Word-Note.png){: .center-image }
 
 * The VocabHunter tests were all moved to JUnit 5.  You can read all about how this was done in the article [Migrating to JUnit 5].
-* SonarQube software quality analysis is now run on code committed to to the VocabHunter GitHub repository.  Have a look at the latest results on the [VocabHunter SonarCloud Dashboard].  This change helps to ensure that the VocabHunter codebase remains of high quality.
+* SonarQube software quality analysis is now run on code committed to the VocabHunter GitHub repository.  Have a look at the latest results on the [VocabHunter SonarCloud Dashboard].  This change helps to ensure that the VocabHunter codebase remains of high quality.
 * VocabHunter builds now run [SpotBugs] instead of FindBugs.  Again, this helps to maintain the code quality in the system.
 * As usual, a few software libraries used internally by VocabHunter were updated.
 
