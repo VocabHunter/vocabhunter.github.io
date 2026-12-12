@@ -62,7 +62,7 @@ Finally, some acknowledgements for this website:
 [TestFXProject]:https://github.com/TestFX/TestFX
 [ControlsFX]:https://github.com/controlsfx/controlsfx
 [Font Awesome]:https://fortawesome.github.io/Font-Awesome/
-[Gluon Ignite]:http://gluonhq.com/labs/ignite/
+[Gluon Ignite]:https://github.com/gluonhq/ignite
 [Guice]:https://github.com/google/guice
 [JUnit]:http://junit.org/
 

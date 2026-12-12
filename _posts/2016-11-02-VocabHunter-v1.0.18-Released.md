@@ -54,5 +54,5 @@ ___
 [Open Source & Secret Santa with Santulator]:https://medium.com/techking/open-source-secret-santa-with-santulator-9101972359fc
 [Danny Althoff]:https://github.com/FibreFoX
 [FontAwesomeFX]:https://bitbucket.org/Jerady/fontawesomefx
-[Gluon Ignite]:http://gluonhq.com/labs/ignite/
+[Gluon Ignite]:https://github.com/gluonhq/ignite
 [Guice]:https://github.com/google/guice

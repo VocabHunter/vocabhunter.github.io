@@ -288,7 +288,7 @@ ___
 [KingTechBlog2]:https://medium.com/techking/how-javafx-was-used-to-build-a-desktop-application-7d4c680d8dc
 [Open Source & Secret Santa with Santulator]:https://medium.com/techking/open-source-secret-santa-with-santulator-9101972359fc
 
-[Gluon Ignite]:http://gluonhq.com/labs/ignite/
+[Gluon Ignite]:https://github.com/gluonhq/ignite
 [Google Guice]:https://github.com/google/guice
 [Spring]:https://projects.spring.io/spring-framework/
 [Dagger]:http://square.github.io/dagger/
