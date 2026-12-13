@@ -33,7 +33,7 @@ Part of the work on this release included a major upgrade of the tests, moving t
 
 # The Road to Java 9
 
-VocabHunter is built to work with Java 8.  Work has started to adapt the system to Java 9.  If you're interested, take a look at the experimental [VocabHunter JDK 9 branch] and the associated [VocabHunter JDK 9 milestone].
+VocabHunter is built to work with Java 8.  Work has started to adapt the system to Java 9.  If you're interested, take a look at the experimental VocabHunter JDK 9 branch and the associated [VocabHunter JDK 9 milestone].
 
 {% include share.html %}
 ___
@@ -64,7 +64,6 @@ ___
 
 [VocabHunter SonarCloud Dashboard]:https://sonarcloud.io/dashboard?id=io.github.vocabhunter%3Avocabhunter
 
-[VocabHunter JDK 9 branch]:https://github.com/VocabHunter/VocabHunter/tree/jdk9
 [VocabHunter JDK 9 milestone]:https://github.com/VocabHunter/VocabHunter/milestone/1
 
 [SpotBugs]:https://github.com/spotbugs/spotbugs

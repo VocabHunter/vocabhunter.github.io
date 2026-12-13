@@ -28,7 +28,7 @@ While working on this release I republished the article [Building a JavaFX Searc
 
 # Java 9 Support Coming Soon...
 
-VocabHunter is built to work with Java 8.  Work continues to adapt the system to Java 9.  If you're interested, take a look at the experimental [VocabHunter JDK 9 branch] and the associated [VocabHunter JDK 9 milestone].
+VocabHunter is built to work with Java 8.  Work continues to adapt the system to Java 9.  If you're interested, take a look at the experimental VocabHunter JDK 9 branch and the associated [VocabHunter JDK 9 milestone].
 
 {% include share.html %}
 ___
@@ -57,5 +57,4 @@ ___
 [KingTechBlog2]:https://medium.com/techking/how-javafx-was-used-to-build-a-desktop-application-7d4c680d8dc
 [Open Source & Secret Santa with Santulator]:https://medium.com/techking/open-source-secret-santa-with-santulator-9101972359fc
 
-[VocabHunter JDK 9 branch]:https://github.com/VocabHunter/VocabHunter/tree/jdk9
 [VocabHunter JDK 9 milestone]:https://github.com/VocabHunter/VocabHunter/milestone/1
