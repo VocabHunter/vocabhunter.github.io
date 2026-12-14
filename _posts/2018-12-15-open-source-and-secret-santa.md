@@ -7,13 +7,15 @@ author: Adam
 description: Find out how the Santulator JavaFX user interface was given a colourful festive feel and some of the secrets of how it works behind the scenes.
 excerpt: A look inside Santulator, the Open Source Secret Santa program. Find out how the JavaFX user interface was given a colourful festive feel and some of the secrets of how it works behind the scenes.
 ---
-[![Open Source & Secret Santa with Santulator](/assets/Santulator-Open-Source-And-Secret-Santa.png){: .center-image }][Open Source & Secret Santa with Santulator]
+![Open Source & Secret Santa with Santulator](/assets/Santulator-Open-Source-And-Secret-Santa.png){: .center-image }
 
-My article [Open Source & Secret Santa with Santulator] has just been published on the King Tech Blog.
+My article Open Source & Secret Santa with Santulator has just been published on the King Tech Blog.
+
+*The King Tech Blog no longer exists, so this article is no longer available.*
 
 In the article you can find out about how Santulator works behind the scenes.  The user interface has a festive colour scheme and I explain how this was achieved with JavaFX CSS.
 
-[![Santulator Festive Colour Scheme](/assets/Santulator-Festive-Colour-Scheme.png){: .center-image }][Open Source & Secret Santa with Santulator]
+![Santulator Festive Colour Scheme](/assets/Santulator-Festive-Colour-Scheme.png){: .center-image }
 
 {% include share.html %}
 ___
@@ -29,5 +31,4 @@ ___
 [Dependency Injection in JavaFX]:/2016/11/13/JavaFX-Dependency-Injection.html
 [Building a JavaFX Search Bar]:/2017/01/15/Search-Bar.html
 [Read (Almost) Any Document in Java]:/2017/04/30/Read-Any-Document-Format.html
-[Open Source & Secret Santa with Santulator]:https://medium.com/techking/open-source-secret-santa-with-santulator-9101972359fc
 [Installable Java Apps with jpackage]:/2021/07/10/installable-java-apps-with-jpackage.html

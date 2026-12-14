@@ -7,7 +7,9 @@ author: Adam
 description: All about the technologies behind VocabHunter
 excerpt: All about the technologies behind VocabHunter.
 ---
-I wrote an article about VocabHunter over at the King Tech Blog: [VocabHunter – A tool for learners of foreign languages][KingTechBlog1].
+I wrote an article about VocabHunter over at the King Tech Blog: VocabHunter – A tool for learners of foreign languages.
+
+*The King Tech Blog no longer exists, so this article is no longer available.*
 
 The article talks about some of the technology behind VocabHunter, highlighting Java 8 and the JavaFX user interface.
 
@@ -28,5 +30,3 @@ ___
 [Read (Almost) Any Document in Java]:/2017/04/30/Read-Any-Document-Format.html
 [Migrating to JUnit 5]:/2017/10/17/migrating-to-junit-5.html
 [Installable Java Apps with jpackage]:/2021/07/10/installable-java-apps-with-jpackage.html
-
-[KingTechBlog1]:https://medium.com/techking/vocabhunter-a-tool-for-learners-of-foreign-languages-55c467a6250c
