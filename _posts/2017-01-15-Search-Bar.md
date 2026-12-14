@@ -183,20 +183,15 @@ ___
 * [Installable Java Apps with jpackage]
 * [Migrating to JUnit 5]
 * [Read (Almost) Any Document in Java]
-* [How JavaFX was used to build a desktop application][KingTechBlog2] (King Tech Blog)
 * [User Interface Testing with TestFX][TestFXBlog]
 * [Dependency Injection in JavaFX][DependencyInjection]
-* [VocabHunter – A tool for learners of foreign languages][KingTechBlog1] (King Tech Blog)
-* [Open Source & Secret Santa with Santulator] (King Tech Blog)
 
 [VocabHunter]:/
 [GitHub]:https://github.com/VocabHunter/VocabHunter
 [FixedVersion]:https://github.com/VocabHunter/VocabHunter/tree/1.0.19
 [DependencyInjection]:/2016/11/13/JavaFX-Dependency-Injection.html
 [TestFXBlog]:/2016/07/27/TestFX.html
-[KingTechBlog1]:https://medium.com/techking/vocabhunter-a-tool-for-learners-of-foreign-languages-55c467a6250c
 [KingTechBlog2]:https://medium.com/techking/how-javafx-was-used-to-build-a-desktop-application-7d4c680d8dc
-[Open Source & Secret Santa with Santulator]:https://medium.com/techking/open-source-secret-santa-with-santulator-9101972359fc
 [Read (Almost) Any Document in Java]:/2017/04/30/Read-Any-Document-Format.html
 [Migrating to JUnit 5]:/2017/10/17/migrating-to-junit-5.html
 [Installable Java Apps with jpackage]:/2021/07/10/installable-java-apps-with-jpackage.html

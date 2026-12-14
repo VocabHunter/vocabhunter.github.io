@@ -37,9 +37,7 @@ ___
 * [Read (Almost) Any Document in Java]
 * [Building a JavaFX Search Bar]
 * [Dependency Injection in JavaFX][DependencyInjection]
-* [VocabHunter – A tool for learners of foreign languages][KingTechBlog1] (King Tech Blog)
 * [User Interface Testing with TestFX][TestFX]
-* [Open Source & Secret Santa with Santulator] (King Tech Blog)
 * [Installable Java Apps with jpackage]
 
 [TestFX]:/2016/07/27/TestFX.html
@@ -49,9 +47,7 @@ ___
 [Migrating to JUnit 5]:/2017/10/17/migrating-to-junit-5.html
 [Installable Java Apps with jpackage]:/2021/07/10/installable-java-apps-with-jpackage.html
 
-[KingTechBlog1]:https://medium.com/techking/vocabhunter-a-tool-for-learners-of-foreign-languages-55c467a6250c
 [KingTechBlog2]:https://medium.com/techking/how-javafx-was-used-to-build-a-desktop-application-7d4c680d8dc
-[Open Source & Secret Santa with Santulator]:https://medium.com/techking/open-source-secret-santa-with-santulator-9101972359fc
 [Danny Althoff]:https://github.com/FibreFoX
 [FontAwesomeFX]:https://bitbucket.org/Jerady/fontawesomefx
 [Gluon Ignite]:https://github.com/gluonhq/ignite

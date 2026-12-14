@@ -30,11 +30,8 @@ ___
 
 # Related Articles
 * [User Interface Testing with TestFX]
-* [Open Source & Secret Santa with Santulator] (King Tech Blog)
 * [Read (Almost) Any Document in Java]
 * [Dependency Injection in JavaFX]
-* [VocabHunter – A tool for learners of foreign languages][KingTechBlog1] (King Tech Blog)
-* [How JavaFX was used to build a desktop application][KingTechBlog2] (King Tech Blog)
 
 [Dependency Injection in JavaFX]:/2016/11/13/JavaFX-Dependency-Injection.html
 [User Interface Testing with TestFX]:/2016/07/27/TestFX.html
@@ -43,9 +40,5 @@ ___
 [Using the Java Packager with JDK 11]:https://medium.com/@adam_carroll/java-packager-with-jdk11-31b3d620f4a8
 
 [GitHub]:https://github.com/VocabHunter/VocabHunter
-
-[KingTechBlog1]:https://medium.com/techking/vocabhunter-a-tool-for-learners-of-foreign-languages-55c467a6250c
-[KingTechBlog2]:https://medium.com/techking/how-javafx-was-used-to-build-a-desktop-application-7d4c680d8dc
-[Open Source & Secret Santa with Santulator]:https://medium.com/techking/open-source-secret-santa-with-santulator-9101972359fc
 
 [AdoptOpenJDK]:https://adoptopenjdk.net/

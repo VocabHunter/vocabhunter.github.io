@@ -18,10 +18,8 @@ ___
 * [Migrating to JUnit 5]
 * [Read (Almost) Any Document in Java]
 * [Building a JavaFX Search Bar]
-* [How JavaFX was used to build a desktop application][KingTechBlog2] (King Tech Blog)
 * [User Interface Testing with TestFX][TestFX]
 * [Dependency Injection in JavaFX][DependencyInjection]
-* [Open Source & Secret Santa with Santulator] (King Tech Blog)
 * [Installable Java Apps with jpackage]
 
 [TestFX]:/2016/07/27/TestFX.html
@@ -32,5 +30,3 @@ ___
 [Installable Java Apps with jpackage]:/2021/07/10/installable-java-apps-with-jpackage.html
 
 [KingTechBlog1]:https://medium.com/techking/vocabhunter-a-tool-for-learners-of-foreign-languages-55c467a6250c
-[KingTechBlog2]:https://medium.com/techking/how-javafx-was-used-to-build-a-desktop-application-7d4c680d8dc
-[Open Source & Secret Santa with Santulator]:https://medium.com/techking/open-source-secret-santa-with-santulator-9101972359fc
