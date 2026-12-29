@@ -28,7 +28,7 @@ To get started, install VocabHunter by following the instructions on the [downlo
 
 ### Analysing a Document
 
-Press the "New" button to choose a document to analyse.  VocabHunter can read  a variety of formats including plain text, Microsoft Word and PDF documents.  After clicking on the "New" button you can select your document using a standard file dialogue.  The system will now load and analyse your document and you will see the results of the analysis in the user interface.  You should see something similar to the following:
+Press the "New" button to choose a document to analyse.  VocabHunter can read a variety of formats including plain text, Microsoft Word and PDF documents.  After clicking on the "New" button you can select your document using a standard file dialogue.  The system will now load and analyse your document and you will see the results of the analysis in the user interface.  You should see something similar to the following:
 ![Screenshot of VocabHunter in use](/assets/VocabHunter-in-use-2.png){: .center-image }
 
 ### Saving the Session
@@ -97,7 +97,7 @@ The next item is a tickbox marked "Include words starting with a capital letter"
 The bottom section of the dialogue allows you to exclude files of words.  VocabHunter offers the possibility to filter using two types of file:
 
 * Lists of words in a text document or a spreadsheet.
-* Previously-saved VocabHunter sessions.
+* Previously saved VocabHunter sessions.
 
 These two types of filter are described in the next sections.
 
