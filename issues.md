@@ -33,7 +33,7 @@ The `system.log` file contains information that can help to find out what VocabH
 
 | Operating System   | Directory                               |
 |--------------------|-----------------------------------------|
-| Apple OSX:         | `~/Library/VocabHunter/logs/system.log` |
+| macOS:             | `~/Library/VocabHunter/logs/system.log` |
 | Microsoft Windows: | `%APPDATA%\VocabHunter\logs\system.log` |
 | Linux:             | `~/.VocabHunter/logs/system.log`        |
 

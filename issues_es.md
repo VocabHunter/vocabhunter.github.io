@@ -34,7 +34,7 @@ El fichero `system.log` contiene información que puede ayudar a saber qué esta
 
 | Sistema Operativo  | Directorio                              |
 |--------------------|-----------------------------------------|
-| Apple OSX:         | `~/Library/VocabHunter/logs/system.log` |
+| macOS:             | `~/Library/VocabHunter/logs/system.log` |
 | Microsoft Windows: | `%APPDATA%\VocabHunter\logs\system.log` |
 | Linux:             | `~/.VocabHunter/logs/system.log`        |
 

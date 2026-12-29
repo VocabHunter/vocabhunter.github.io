@@ -18,7 +18,7 @@ En el siguiente pantallazo puede verse cómo funciona esta utilidad:
 ![Screenshot of VocabHunter in use](/assets/VocabHunter-in-use-2.png){: .center-image }
 Una vez que el usuario haya seleccionado las palabras que le resultan desconocidas, podrá ver la lista de palabras tanto en la interfaz de VocabHunter como exportarla en un fichero. Aquí puede verse el vocabulario seleccionado directamente en la interfaz de VocabHunter:
 ![Screenshot of VocabHunter showing selected vocab](/assets/VocabHunter-selected-vocab-2.png){: .center-image }
-El programa funciona en Microsoft Windows, Apple OS X y Linux. Una vez descargado e instalado el software, éste funciona de manera independiente, no se requiere ninguna conexión adicional. Para conocer las instrucciones de descarga e instalación de VocabHunter, puedes visitar la [página de descargas](/es/download).
+El programa funciona en Microsoft Windows, macOS y Linux. Una vez descargado e instalado el software, éste funciona de manera independiente, no se requiere ninguna conexión adicional. Para conocer las instrucciones de descarga e instalación de VocabHunter, puedes visitar la [página de descargas](/es/download).
 
 VocabHunter está disponible de manera gratuita y es un software de Open Source, publicado bajo la [Licencia de Apache, Versión 2.0](http://www.apache.org/licenses/LICENSE-2.0).
 
