@@ -16,7 +16,7 @@ _(This is the download page for VocabHunter.  If you're looking for Santulator, 
 
 Download the latest release of VocabHunter for the Apple Mac here: [VocabHunter-{{site.release_version}}.dmg](https://github.com/VocabHunter/VocabHunter/releases/download/{{site.release_version}}/VocabHunter-{{site.release_version}}.dmg)
 
-Double click the file and in the window that opens, drag the `VocabHunter.app` file into the `Applications` folder.  You should be able to launch it like any other Mac application.
+Double-click the file and in the window that opens, drag the `VocabHunter.app` file into the `Applications` folder.  You should be able to launch it like any other Mac application.
 
 # Microsoft Windows
 

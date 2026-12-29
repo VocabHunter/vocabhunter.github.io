@@ -13,7 +13,7 @@ You can help out by reporting or fixing problems you find.
 
 The VocabHunter project uses the GitHub issue tracker.  First of all you'll need an account with GitHub.  If you don't have an account you can create one [here](https://github.com/join).
 
-Now log onto GitHub and go to the [VocabHunter Issues Page](https://github.com/VocabHunter/VocabHunter/issues).  Here you can see all of the reported issues.  Please first check whether the problem that you've seen has already been reported.  If it hasn't you can press 'New Issue' to report the problem.
+Now log on to GitHub and go to the [VocabHunter Issues Page](https://github.com/VocabHunter/VocabHunter/issues).  Here you can see all of the reported issues.  Please first check whether the problem that you've seen has already been reported.  If it hasn't you can press 'New Issue' to report the problem.
 
 # What to Include in the Bug Report
 
